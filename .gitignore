@@ -1,0 +1,50 @@
+# Build artifacts
+/build/
+/bin/
+*.o
+*.a
+*.so
+*.dylib
+*.exe
+*.dll
+
+# Generated output files
+*.csv
+euler_angles*.csv
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.user
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.Python
+venv/
+env/
+ENV/
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+Makefile
+cmake_install.cmake
+*.cmake
+
+# Dependencies
+matio/
+eigen/
+
+# Temporary files
+*.tmp
+*.bak
+*.log
